@@ -1,6 +1,6 @@
-If you're maintaining a Calagator theme or running a fork from before 369d1cbbf3b74eee638b2dd251e97b601fe11dd3, you'll need to make a few updates to your theme files before deploying the new version.
+If you're maintaining a Calagator theme or running a fork from before [369d1cb](https://github.com/calagator/calagator/commit/369d1cbbf3b74eee638b2dd251e97b601fe11dd3), you'll need to make a few updates to your theme files before deploying the new version.
 
-For more details, take a look at the commits added in #44.
+For more details, take a look at the commits added in [#44](https://github.com/calagator/calagator/pull/44).
 
 1. Change following line in themes/*/views/layouts/application.html.erb:
    
