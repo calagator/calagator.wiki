@@ -55,7 +55,8 @@ How do you become involved in the project:
 
 Step 1:
 
--   Sign up for the [mailing list](http://groups.google.com/group/pdx-tech-calendar)!
+-   Sign up for the [user mailing list](http://groups.google.com/group/pdx-tech-calendar)!
+-   Sign up for the [developer mailing list](https://groups.google.com/forum/#!forum/calagator-development)!
 
 Step 2: Choose as many as you like from the following:
 
@@ -69,13 +70,12 @@ Help garden the site!
 -   Assist with duplicate checking of [events](http://calagator.org/events/duplicates) and [venues](http://calagator.org/events/duplicates)
 -   Edit content (adding details to events)
 -   Correct missing venues and incomplete venue addresses
--   [Wiki](http://code.google.com/p/calagator/w/list) gardening
+-   Wiki gardening
 
 Come to **code sprints**! You don't have to be a programmer; our code sprints are general work sessions, and we also work on **design** issues, **docs**, **project direction**, etc. If you *are* interested in **programming**, or learning Ruby or Rails, our pair programming environment is an excellent environment to learn using Agile methods. We'll be glad to help you set things up.
 
 Bugs!
 
--   File [bug reports](http://code.google.com/p/calagator/issues/list)
--   Verify [bug reports](http://code.google.com/p/calagator/issues/list)
+-   File [bug reports](https://github.com/calagator/calagator/issues?state=open)
 
-Contribute code! Calagator is a Ruby on Rails web application that can be run on any platform, including strange & exotic platforms from the far PNW. (Redmond, WA.) You can find more details on downloading the source and running it locally at http://code.google.com/p/calagator/wiki/DevelopmentSoftware. Calagator will not run well on a shared hosting account, so we recommend sticking to local development unless you intend to deploy it in a production environment.
+Contribute code! Calagator is a Ruby on Rails web application that can be run on any platform, including strange & exotic platforms from the far PNW. (Redmond, WA.) You can find more details on downloading the source and contributing on the [README](https://github.com/calagator/calagator). Calagator will not run well on a shared hosting account, so we recommend sticking to local development unless you intend to deploy it in a production environment.
