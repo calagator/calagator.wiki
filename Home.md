@@ -9,7 +9,8 @@ Current wiki documentation needs major review, reformatting, updating, and editi
 #### Roadmap for updating documentation
 
 1. Initial triage:
-  - Add initial review flags.
+
+  :white_check_mark: ~~~Add initial review flags.~~~
   - Update flags per individual article to indicate type of review needed.
 
 
