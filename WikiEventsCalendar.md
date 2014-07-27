@@ -28,4 +28,5 @@ code: http://www.oddmuse.org/cgi-bin/oddmuse/Calendar\_Extension
 
 example: http://gay.hfxns.org/LocalEvents
 
-INITIAL REVIEW NEEDED
+SUGGESTED DELETION
+PENDING MAINTAINER REVIEW

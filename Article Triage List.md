@@ -27,12 +27,12 @@ Article Name | Current Flag
 [GeocodingAndMapping](GeocodingAndMapping) | INITIAL REVIEW NEEDED
 [hCalendar](hCalendar) | INITIAL REVIEW NEEDED
 [Home](Home) | INITIAL REVIEW NEEDED
-[HowToContributeToCalagator](HowToContributeToCalagator) | INITIAL REVIEW NEEDED
+[How To Contribute To Calagator](How To Contribute To Calagator) | CONTENT UPDATES NEEDED; FORMATTING UPDATES NEEDED
 [HowToSubmitAPatch](HowToSubmitAPatch) | INITIAL REVIEW NEEDED
 [Icalendar](Icalendar) | INITIAL REVIEW NEEDED
 [IcalLocation](IcalLocation) | INITIAL REVIEW NEEDED
 [IncommingEventDataFormats](IncommingEventDataFormats) | SUGGESTED DELETION; PENDING MAINTAINER REIVEW
-[Index](Index) | INITIAL REVIEW NEEDED
+[Index](Index) | CONTENT UPDATES NEEDED
 [IndexCardsFromCodesprints](IndexCardsFromCodesprints) | INITIAL REVIEW NEEDED
 [InstallGuideForUbuntu](InstallGuideForUbuntu) | INITIAL REVIEW NEEDED
 [MigrationsInSQLite](MigrationsInSQLite) | INITIAL REVIEW NEEDED
@@ -49,4 +49,4 @@ Article Name | Current Flag
 [SearchAPI](SearchAPI) | INITIAL REVIEW NEEDED
 [StatusReports](StatusReports) | INITIAL REVIEW NEEDED
 [TimeEdgeCasesAndZones](TimeEdgeCasesAndZones) | INITIAL REVIEW NEEDED
-[WikiEventsCalendar](WikiEventsCalendar) | INITIAL REVIEW NEEDED
+[WikiEventsCalendar](WikiEventsCalendar) | SUGGESTED DELETION; PENDING MAINTAINER REVIEW
