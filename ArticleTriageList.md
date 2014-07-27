@@ -7,7 +7,7 @@ Icalendar.md | INITIAL REVIEW NEEDED
 AeAcalendarNotes.md | INITIAL REVIEW NEEDED
 IncomingEventDataFormats.md | INITIAL REVIEW NEEDED
 Asset-Pipeline-Theme-Upgrade.md | INITIAL REVIEW NEEDED
-IncommingEventDataFormats.md | INITIAL REVIEW NEEDED
+IncommingEventDataFormats.md | SUGGESTED DELETION; PENDING MAINTAINER REIVEW
 AttributeValidation.md | INITIAL REVIEW NEEDED
 Index.md | INITIAL REVIEW NEEDED
 CalagatorImportFormats.md | INITIAL REVIEW NEEDED
