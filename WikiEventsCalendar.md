@@ -27,3 +27,5 @@ It also seems to use forms for manual entry and editing of events, e.g., see the
 code: http://www.oddmuse.org/cgi-bin/oddmuse/Calendar\_Extension
 
 example: http://gay.hfxns.org/LocalEvents
+
+INITIAL REVIEW NEEDED

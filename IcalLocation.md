@@ -389,3 +389,5 @@ END:VCALENDAR
 -   Someone who complies with the spec could create a file with all events or venues grouped at the end, or with one venue listing for many events.
 -   The VVENUE RFC is still a draft. It might not be adopted, and it could be changed before adoption (although changes are likely to be minor).
 
+
+INITIAL REVIEW NEEDED

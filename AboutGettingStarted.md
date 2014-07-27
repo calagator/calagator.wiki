@@ -79,3 +79,5 @@ Bugs!
 -   File [bug reports](https://github.com/calagator/calagator/issues?state=open)
 
 Contribute code! Calagator is a Ruby on Rails web application that can be run on any platform, including strange & exotic platforms from the far PNW. (Redmond, WA.) You can find more details on downloading the source and contributing on the [README](https://github.com/calagator/calagator). Calagator will not run well on a shared hosting account, so we recommend sticking to local development unless you intend to deploy it in a production environment.
+
+INITIAL REVIEW NEEDED

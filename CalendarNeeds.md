@@ -8,3 +8,5 @@ The Portland tech community needs a calendar that is...
 -   exported into every calendar format we can for easy publishing and reuse.
 -   owned by the community: not dependent on the continued participation/support of any individual contributor or company
 
+
+INITIAL REVIEW NEEDED

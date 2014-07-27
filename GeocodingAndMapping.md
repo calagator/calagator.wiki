@@ -27,3 +27,5 @@ GeoKit and the mapping plugin use the Google Maps API, which requires a key; the
 -   Calagator reads the key from "config/geocoder\_api\_key.yml" at startup, if it's present. If this file isn't present, no geocoding is performed.
 -   This file isn't checked into the source tree; instead, copy config/geocoder\_api\_key.yml.example to config/geocoder\_api\_key.yml and put your own key into it, following the instructions in it.
 
+
+INITIAL REVIEW NEEDED

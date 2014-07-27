@@ -125,3 +125,5 @@ The system should import iCalendar
 ~~The system should create a a venue record from locations on an imported event.~~
 
 ~~Create wiki page for email template~~
+
+INITIAL REVIEW NEEDED

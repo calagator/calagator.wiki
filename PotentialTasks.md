@@ -71,3 +71,5 @@ Like above, except that instead of attaching a file, body of email contains URL(
 ### Fill out spreadsheet
 
 The existing [PDXTechCalendarList](http://spreadsheets.google.com/pub?key=pChl5a7IzmClfjuh4YxgOCQ) spreadsheet has a good list of calendars, but most fields need filling in.
+
+INITIAL REVIEW NEEDED

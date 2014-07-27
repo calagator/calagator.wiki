@@ -43,3 +43,5 @@ You can also edit events to add more information (such as a venue address, or th
 ## Outside Portland
 
 For information on extending Calagator beyond the Portland area, see [[Calagator Outside Portland | CalagatorOutsidePortland]]
+
+INITIAL REVIEW NEEDED

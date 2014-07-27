@@ -14,3 +14,5 @@ There might not be existing software or services that do what we want, but many 
 
 -   an iCal parser for python: http://codespeak.net/icalendar/ (not that we're set on python, but it was mentioned above.
 
+
+INITIAL REVIEW NEEDED

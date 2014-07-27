@@ -71,3 +71,5 @@ Ideas on adapting Calagator for different local conditions (language, date/time 
 -   Calagator should display dates and times in local format. Some ideas: Format is a variable. Administrator picks default; user can change.
 -   Date/Time picker should use the local language and date/time format
 
+
+INITIAL REVIEW NEEDED

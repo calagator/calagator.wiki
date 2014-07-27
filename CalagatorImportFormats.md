@@ -58,3 +58,5 @@ The import URL must be one of: `http`, `https`, or `webcal`.
 To simplify importing, you can use the Calagator bookmarklet. On [Import Events](http://calagator.org/sources/new) drag the "Add to Calagator" link to the Bookmarks Toolbar of your browser.
 
 Then, to import a calendar or event, navigate to the calendar or event in your browser and click on the Bookmarklet.
+
+INITIAL REVIEW NEEDED

@@ -82,3 +82,4 @@ the asset pipeline.
 	    $> RAILS_ENV=preview bundle exec rails s -blocalhost
 
    And walking through your application, keeping an eye for any 404 errors.
+INITIAL REVIEW NEEDED

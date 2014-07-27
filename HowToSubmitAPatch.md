@@ -68,3 +68,5 @@ Patience, grasshopper.
 ## Step 9: Feedback
 
 Through discussion on the list, we'll decide whether the patch can be applied in the next stable release, needs more work, or belongs in a fork of the project due to differing goals.
+
+INITIAL REVIEW NEEDED

@@ -89,3 +89,5 @@ url
 -   Currently validates url syntax by `URI.parse(url)`. In Import, also tries to import, so validates url substance.
 -   Other attributes are created by Calagator
 
+
+INITIAL REVIEW NEEDED

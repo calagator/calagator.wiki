@@ -55,3 +55,5 @@ No event feeds. No microformats in use. No api.
 ## Craigslist.org
 
 RSS feed available, but may be unreliable. Also, may be truncated and will not contain full event data.
+
+INITIAL REVIEW NEEDED

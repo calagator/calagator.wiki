@@ -324,3 +324,5 @@ Results logged to /opt/ruby-enterprise-1.8.6-20090421/lib/ruby/gems/1.8/gems/sql
 ~~~~
 
 Fix: Confirm that sqlite3 and libsqlite3-dev are installed.
+
+INITIAL REVIEW NEEDED

@@ -24,3 +24,5 @@ How to contribute code that is incomplete
 -   put the other (not good) changes into a branch, and
 -   flag the branch with an [Issue](http://code.google.com/p/calagator/issues/list).
 
+
+INITIAL REVIEW NEEDED

@@ -141,3 +141,5 @@ VEVENTs have STATUS property which can be TENTATIVE, CONFIRMED, or CANCELLED. It
 Gardening tool -- we'll probably want a way to review "stale" events. "Stale" means recurring events that have not had a confirmed event in (period of time to be determined).
 
 Suggestion: Display list of such events with Delete / Confirm / Skip radio buttons for batch updates.
+
+INITIAL REVIEW NEEDED
