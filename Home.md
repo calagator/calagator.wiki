@@ -10,9 +10,8 @@ Current wiki documentation needs major review, reformatting, updating, and editi
 
 1. Initial triage:
 
-  :white_check_mark: ~~~Add initial review flags.~~~
-  - Update flags per individual article to indicate type of review needed.
-
+  :white_check_mark: ~~Add initial review flags.~~
+  - Update flags per individual article to indicate type of review needed. Please update accordingly on the **[Article Triage List](ArticleTriageList.md)**
 
 3. Update content and flag for maintainer review.
 
