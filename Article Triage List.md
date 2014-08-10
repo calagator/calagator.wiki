@@ -8,7 +8,7 @@ Article Name | Current Flag
 [Asset-Pipeline-Theme-Upgrade](Asset-Pipeline-Theme-Upgrade) | INITIAL REVIEW NEEDED
 [AttributeValidation](AttributeValidation) | INITIAL REVIEW NEEDED
 [CalagatorImportFormats](CalagatorImportFormats) | INITIAL REVIEW NEEDED
-[CalagatorInTheWild](CalagatorInTheWild) | INITIAL REVIEW NEEDED
+[CalagatorInTheWild](CalagatorInTheWild) | CONTENT UPDATES NEEDED
 [CalagatorOutsidePortland](CalagatorOutsidePortland) | CONTENT UPDATES NEEDED
 [CalagatorProjectDescriptionForHomePage](CalagatorProjectDescriptionForHomePage) | INITIAL REVIEW NEEDED
 [CalagatorUserGuide](CalagatorUserGuide) | INITIAL REVIEW NEEDED
