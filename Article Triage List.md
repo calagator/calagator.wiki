@@ -5,7 +5,7 @@ Article Name | Current Flag
 [_Sidebar](_Sidebar) | INITIAL REVIEW NEEDED
 [AboutGettingStarted](AboutGettingStarted) | INITIAL REVIEW NEEDED
 [AeAcalendarNotes](AeAcalendarNotes) | SUGGESTED DELETION
-[Asset-Pipeline-Theme-Upgrade](Asset-Pipeline-Theme-Upgrade) | INITIAL REVIEW NEEDED
+[Asset-Pipeline-Theme-Upgrade](Asset-Pipeline-Theme-Upgrade) | SUGGESTED DELETION
 [AttributeValidation](AttributeValidation) | SUGGESTED DELETION
 [CalagatorImportFormats](CalagatorImportFormats) | INITIAL REVIEW NEEDED
 [CalagatorInTheWild](CalagatorInTheWild) | CONTENT UPDATES NEEDED
