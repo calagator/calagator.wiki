@@ -34,7 +34,7 @@ Article Name | Current Flag
 [IncommingEventDataFormats](IncommingEventDataFormats) | SUGGESTED DELETION; PENDING MAINTAINER REIVEW
 [Index](Index) | CONTENT UPDATES NEEDED
 [IndexCardsFromCodesprints](IndexCardsFromCodesprints) | INITIAL REVIEW NEEDED
-[InstallGuideForUbuntu](InstallGuideForUbuntu) | INITIAL REVIEW NEEDED
+[InstallGuideForUbuntu](InstallGuideForUbuntu) | CONTENT UPDATES NEEDED
 [MigrationsInSQLite](MigrationsInSQLite) | INITIAL REVIEW NEEDED
 [MobileCalagator](MobileCalagator) | INITIAL REVIEW NEEDED
 [MultipleLocales](MultipleLocales) | INITIAL REVIEW NEEDED
