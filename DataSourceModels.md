@@ -56,4 +56,5 @@ No event feeds. No microformats in use. No api.
 
 RSS feed available, but may be unreliable. Also, may be truncated and will not contain full event data.
 
-INITIAL REVIEW NEEDED
+CONTENT UPDATES NEEDED
+-- This content is totally out of date, but a revised version that documents sources we do want to use now may be useful
