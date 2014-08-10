@@ -16,7 +16,7 @@ Article Name | Current Flag
 [ContributingIncompleteCode](ContributingIncompleteCode) | DELETED
 [Contributors](Contributors) | SUGGESTED DELETION
 [DataSourceModels](DataSourceModels) | CONTENT UPDATES NEEDED
-[DevelopmentSoftware](DevelopmentSoftware) | INITIAL REVIEW NEEDED
+[DevelopmentSoftware](DevelopmentSoftware) | CONTENT UPDATES NEEDED
 [DocumentationToCreate](DocumentationToCreate) | INITIAL REVIEW NEEDED
 [DuplicatePreventionSurveyArticle](DuplicatePreventionSurveyArticle) | INITIAL REVIEW NEEDED
 [EmailTemplate](EmailTemplate) | INITIAL REVIEW NEEDED
