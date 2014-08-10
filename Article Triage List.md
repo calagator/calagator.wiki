@@ -30,7 +30,7 @@ Article Name | Current Flag
 [HowToSubmitAPatch](HowToSubmitAPatch) | INITIAL REVIEW NEEDED
 [Icalendar](Icalendar) | INITIAL REVIEW NEEDED
 [IcalLocation](IcalLocation) | INITIAL REVIEW NEEDED
-[IncommingEventDataFormats](IncommingEventDataFormats) | SUGGESTED DELETION; PENDING MAINTAINER REIVEW
+[IncommingEventDataFormats](IncommingEventDataFormats) | deleted
 [Index](Index) | CONTENT UPDATES NEEDED
 [IndexCardsFromCodesprints](IndexCardsFromCodesprints) | INITIAL REVIEW NEEDED
 [InstallGuideForUbuntu](InstallGuideForUbuntu) | CONTENT UPDATES NEEDED
