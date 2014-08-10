@@ -42,7 +42,7 @@ Article Name | Current Flag
 [PotentialTasks](PotentialTasks) | INITIAL REVIEW NEEDED
 [Preventing-Spam](Preventing-Spam) | INITIAL REVIEW NEEDED
 [RecurringEvents](RecurringEvents) | INITIAL REVIEW NEEDED
-[Resources](Resources) | INITIAL REVIEW NEEDED
+[Resources](Resources) | deleted
 [Roadmap](Roadmap) | INITIAL REVIEW NEEDED
 [RubyUpgradeGuideForDebianAndUbuntu](RubyUpgradeGuideForDebianAndUbuntu) | INITIAL REVIEW NEEDED
 [SearchAPI](SearchAPI) | INITIAL REVIEW NEEDED
