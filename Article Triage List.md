@@ -7,7 +7,7 @@ Article Name | Current Flag
 [AeAcalendarNotes](AeAcalendarNotes) | SUGGESTED DELETION
 [Asset-Pipeline-Theme-Upgrade](Asset-Pipeline-Theme-Upgrade) | SUGGESTED DELETION
 [AttributeValidation](AttributeValidation) | SUGGESTED DELETION
-[CalagatorImportFormats](CalagatorImportFormats) | INITIAL REVIEW NEEDED
+[CalagatorImportFormats](CalagatorImportFormats) | CONTENT UPDATES NEEDED
 [CalagatorInTheWild](CalagatorInTheWild) | CONTENT UPDATES NEEDED
 [CalagatorOutsidePortland](CalagatorOutsidePortland) | CONTENT UPDATES NEEDED
 [CalagatorProjectDescriptionForHomePage](CalagatorProjectDescriptionForHomePage) | INITIAL REVIEW NEEDED
