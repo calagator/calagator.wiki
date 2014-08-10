@@ -11,7 +11,7 @@ Article Name | Current Flag
 [CalagatorInTheWild](CalagatorInTheWild) | CONTENT UPDATES NEEDED
 [CalagatorOutsidePortland](CalagatorOutsidePortland) | CONTENT UPDATES NEEDED
 [CalagatorProjectDescriptionForHomePage](CalagatorProjectDescriptionForHomePage) | INITIAL REVIEW NEEDED
-[CalagatorUserGuide](CalagatorUserGuide) | INITIAL REVIEW NEEDED
+[CalagatorUserGuide](CalagatorUserGuide) | CONTENT UPDATES NEEDED
 [CalendarNeeds](CalendarNeeds) | INITIAL REVIEW NEEDED
 [ContributingIncompleteCode](ContributingIncompleteCode) | INITIAL REVIEW NEEDED
 [Contributors](Contributors) | INITIAL REVIEW NEEDED
