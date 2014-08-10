@@ -13,7 +13,7 @@ Article Name | Current Flag
 [CalagatorProjectDescriptionForHomePage](CalagatorProjectDescriptionForHomePage) | INITIAL REVIEW NEEDED
 [CalagatorUserGuide](CalagatorUserGuide) | CONTENT UPDATES NEEDED
 [CalendarNeeds](CalendarNeeds) | renamed to Founding Statement of Purpose, cleaned up
-[ContributingIncompleteCode](ContributingIncompleteCode) | INITIAL REVIEW NEEDED
+[ContributingIncompleteCode](ContributingIncompleteCode) | DELETED
 [Contributors](Contributors) | INITIAL REVIEW NEEDED
 [DataSourceModels](DataSourceModels) | INITIAL REVIEW NEEDED
 [DevelopmentSoftware](DevelopmentSoftware) | INITIAL REVIEW NEEDED
