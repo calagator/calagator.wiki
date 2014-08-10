@@ -48,4 +48,4 @@ Article Name | Current Flag
 [SearchAPI](SearchAPI) | SUGGESTED DELETION
 [StatusReports](StatusReports) | CONTENT UPDATES NEEDED
 [TimeEdgeCasesAndZones](TimeEdgeCasesAndZones) | INITIAL REVIEW NEEDED
-[WikiEventsCalendar](WikiEventsCalendar) | SUGGESTED DELETION; PENDING MAINTAINER REVIEW
+[WikiEventsCalendar](WikiEventsCalendar) | deleted
