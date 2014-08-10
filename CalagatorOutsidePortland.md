@@ -30,4 +30,4 @@ Sketches or wireframes of how you think the expanded Calagator should work will 
 
 Go ahead! Calagator is provided under the open source MIT License. But in that spirit, we hope you'll share your changes with the rest of us too. If you contribute your patches to us under the MIT License, we'll do our best to include them in the mainline code.
 
-INITIAL REVIEW NEEDED
+CONTENT UPDATES NEEDED
