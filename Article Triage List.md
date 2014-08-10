@@ -14,7 +14,7 @@ Article Name | Current Flag
 [CalagatorUserGuide](CalagatorUserGuide) | CONTENT UPDATES NEEDED
 [CalendarNeeds](CalendarNeeds) | renamed to Founding Statement of Purpose, cleaned up
 [ContributingIncompleteCode](ContributingIncompleteCode) | DELETED
-[Contributors](Contributors) | INITIAL REVIEW NEEDED
+[Contributors](Contributors) | SUGGESTED DELETION
 [DataSourceModels](DataSourceModels) | INITIAL REVIEW NEEDED
 [DevelopmentSoftware](DevelopmentSoftware) | INITIAL REVIEW NEEDED
 [DocumentationToCreate](DocumentationToCreate) | INITIAL REVIEW NEEDED
