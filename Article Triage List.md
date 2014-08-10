@@ -15,7 +15,7 @@ Article Name | Current Flag
 [CalendarNeeds](CalendarNeeds) | renamed to Founding Statement of Purpose, cleaned up
 [ContributingIncompleteCode](ContributingIncompleteCode) | DELETED
 [Contributors](Contributors) | SUGGESTED DELETION
-[DataSourceModels](DataSourceModels) | INITIAL REVIEW NEEDED
+[DataSourceModels](DataSourceModels) | CONTENT UPDATES NEEDED
 [DevelopmentSoftware](DevelopmentSoftware) | INITIAL REVIEW NEEDED
 [DocumentationToCreate](DocumentationToCreate) | INITIAL REVIEW NEEDED
 [DuplicatePreventionSurveyArticle](DuplicatePreventionSurveyArticle) | INITIAL REVIEW NEEDED
