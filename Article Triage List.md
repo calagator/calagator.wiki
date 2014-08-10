@@ -34,7 +34,7 @@ Article Name | Current Flag
 [Index](Index) | CONTENT UPDATES NEEDED
 [IndexCardsFromCodesprints](IndexCardsFromCodesprints) | INITIAL REVIEW NEEDED
 [InstallGuideForUbuntu](InstallGuideForUbuntu) | CONTENT UPDATES NEEDED
-[MigrationsInSQLite](MigrationsInSQLite) | INITIAL REVIEW NEEDED
+[MigrationsInSQLite](MigrationsInSQLite) | SUGGESTED DELETION
 [MobileCalagator](MobileCalagator) | INITIAL REVIEW NEEDED
 [MultipleLocales](MultipleLocales) | INITIAL REVIEW NEEDED
 [NotifyingUserOfDuplicates](NotifyingUserOfDuplicates) | INITIAL REVIEW NEEDED
