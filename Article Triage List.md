@@ -21,7 +21,7 @@ Article Name | Current Flag
 [DuplicatePreventionSurveyArticle](DuplicatePreventionSurveyArticle) | INITIAL REVIEW NEEDED
 [EmailTemplate](EmailTemplate) | INITIAL REVIEW NEEDED
 [EventDuplication](EventDuplication) | INITIAL REVIEW NEEDED
-[FAQ](FAQ) | INITIAL REVIEW NEEDED
+[FAQ](FAQ) | CONTENT UPDATES NEEDED
 [FieldChanges](FieldChanges) | INITIAL REVIEW NEEDED
 [GeocodingAndMapping](GeocodingAndMapping) | INITIAL REVIEW NEEDED
 [hCalendar](hCalendar) | INITIAL REVIEW NEEDED
