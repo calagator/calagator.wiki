@@ -9,7 +9,7 @@ Article Name | Current Flag
 [AttributeValidation](AttributeValidation) | INITIAL REVIEW NEEDED
 [CalagatorImportFormats](CalagatorImportFormats) | INITIAL REVIEW NEEDED
 [CalagatorInTheWild](CalagatorInTheWild) | INITIAL REVIEW NEEDED
-[CalagatorOutsidePortland](CalagatorOutsidePortland) | INITIAL REVIEW NEEDED
+[CalagatorOutsidePortland](CalagatorOutsidePortland) | CONTENT UPDATES NEEDED
 [CalagatorProjectDescriptionForHomePage](CalagatorProjectDescriptionForHomePage) | INITIAL REVIEW NEEDED
 [CalagatorProjectDescriptionForHomePage](CalagatorProjectDescriptionForHomePage) | INITIAL REVIEW NEEDED
 [CalagatorUserGuide](CalagatorUserGuide) | INITIAL REVIEW NEEDED
