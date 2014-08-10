@@ -17,7 +17,7 @@ Article Name | Current Flag
 [Contributors](Contributors) | SUGGESTED DELETION
 [DataSourceModels](DataSourceModels) | CONTENT UPDATES NEEDED
 [DevelopmentSoftware](DevelopmentSoftware) | CONTENT UPDATES NEEDED
-[DocumentationToCreate](DocumentationToCreate) | INITIAL REVIEW NEEDED
+[DocumentationToCreate](DocumentationToCreate) | CONTENT UPDATES NEEDED
 [DuplicatePreventionSurveyArticle](DuplicatePreventionSurveyArticle) | INITIAL REVIEW NEEDED
 [EmailTemplate](EmailTemplate) | INITIAL REVIEW NEEDED
 [EventDuplication](EventDuplication) | INITIAL REVIEW NEEDED
