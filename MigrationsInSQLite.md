@@ -20,4 +20,4 @@ The solution:
 -   gem install sqlite3-ruby
 
 
-INITIAL REVIEW NEEDED
+SUGGESTED DELETION
