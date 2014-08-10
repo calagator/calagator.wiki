@@ -10,4 +10,4 @@ Read the [current instructions for installing Calagator](http://github.com/calag
 
 There's also an [[Install Guide for Ubuntu | InstallGuideForUbuntu]] that describes in detail how to setup Ubuntu 9.04 "Jaunty" with Ruby Enterprise Edition and Phusion Passenger.
 
-INITIAL REVIEW NEEDED
+CONTENT UPDATES NEEDED
