@@ -894,4 +894,4 @@ Results:
 
 We’ll be meeting again in two weeks, on February 2nd, for another round. Please feel welcome to attend whether or not you program or write HTML. We worked on many things that everyone can help with, including brainstorming, researching, and planning. Or if you have other skills you’d like to contribute, but don’t know how to get started, email the list and we’ll help.
 
-INITIAL REVIEW NEEDED
+CONTENT UPDATES NEEDED
