@@ -22,7 +22,7 @@ Article Name | Current Flag
 [EmailTemplate](EmailTemplate) | INITIAL REVIEW NEEDED
 [EventDuplication](EventDuplication) | INITIAL REVIEW NEEDED
 [FAQ](FAQ) | CONTENT UPDATES NEEDED
-[FieldChanges](FieldChanges) | INITIAL REVIEW NEEDED
+[FieldChanges](FieldChanges) | deleted
 [GeocodingAndMapping](GeocodingAndMapping) | INITIAL REVIEW NEEDED
 [hCalendar](hCalendar) | INITIAL REVIEW NEEDED
 [Home](Home) | INITIAL REVIEW NEEDED
