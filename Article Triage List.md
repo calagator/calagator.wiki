@@ -45,7 +45,7 @@ Article Name | Current Flag
 [Resources](Resources) | deleted
 [Roadmap](Roadmap) | INITIAL REVIEW NEEDED
 [RubyUpgradeGuideForDebianAndUbuntu](RubyUpgradeGuideForDebianAndUbuntu) | deleted
-[SearchAPI](SearchAPI) | INITIAL REVIEW NEEDED
+[SearchAPI](SearchAPI) | SUGGESTED DELETION
 [StatusReports](StatusReports) | INITIAL REVIEW NEEDED
 [TimeEdgeCasesAndZones](TimeEdgeCasesAndZones) | INITIAL REVIEW NEEDED
 [WikiEventsCalendar](WikiEventsCalendar) | SUGGESTED DELETION; PENDING MAINTAINER REVIEW
