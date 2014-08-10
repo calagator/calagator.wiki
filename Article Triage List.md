@@ -12,7 +12,7 @@ Article Name | Current Flag
 [CalagatorOutsidePortland](CalagatorOutsidePortland) | CONTENT UPDATES NEEDED
 [CalagatorProjectDescriptionForHomePage](CalagatorProjectDescriptionForHomePage) | INITIAL REVIEW NEEDED
 [CalagatorUserGuide](CalagatorUserGuide) | CONTENT UPDATES NEEDED
-[CalendarNeeds](CalendarNeeds) | INITIAL REVIEW NEEDED
+[CalendarNeeds](CalendarNeeds) | renamed to Founding Statement of Purpose, cleaned up
 [ContributingIncompleteCode](ContributingIncompleteCode) | INITIAL REVIEW NEEDED
 [Contributors](Contributors) | INITIAL REVIEW NEEDED
 [DataSourceModels](DataSourceModels) | INITIAL REVIEW NEEDED
