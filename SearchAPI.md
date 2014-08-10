@@ -116,4 +116,4 @@ A top-level method generally will parallel the API. The top-level method returns
 -   [Wire frames for temporary Search UI](http://groups.google.com/group/pdx-tech-calendar/browse_thread/thread/2b920ff883363796) PDX Tech Calendar Discussion
 
 
-INITIAL REVIEW NEEDED
+SUGGESTED DELETION
