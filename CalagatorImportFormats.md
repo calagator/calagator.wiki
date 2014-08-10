@@ -59,4 +59,5 @@ To simplify importing, you can use the Calagator bookmarklet. On [Import Events]
 
 Then, to import a calendar or event, navigate to the calendar or event in your browser and click on the Bookmarklet.
 
-INITIAL REVIEW NEEDED
+CONTENT UPDATES NEEDED
+-- This could do a better job of providing reference information about the formats we support, especially up-to-date info on hCalendar and microformats. It also doesn't talk about things we can import through various services' APIs.
