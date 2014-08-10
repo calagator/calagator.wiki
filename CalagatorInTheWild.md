@@ -14,4 +14,4 @@ Links to sites using Calagator:
 -   [Tol-Calagator (Toledo)](http://tol-calagator.org/)
 
 
-INITIAL REVIEW NEEDED
+CONTENT UPDATES NEEDED
