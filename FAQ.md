@@ -34,4 +34,4 @@ Calagator allows anyone to read, add, and edit events and venues without creatin
 
 ## How can I get involved with this project?
 
-INITIAL REVIEW NEEDED
+CONTENT UPDATES NEEDED
