@@ -49,3 +49,5 @@
   #188, Merging mobile and desktop stylesheets. Remove print media option and wrap everything in a media query. Helper deleted, once tests referencing them go away this should pass Travis.
 
   #194, Narrowing search results for events. 
+
+Discussed setting up a new sprint. Decided on Saturday, August 23, 2014 at Elemental.
