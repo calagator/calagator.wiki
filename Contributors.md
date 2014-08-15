@@ -1,0 +1,1 @@
+Please see [CONTRIBUTORS.md](https://github.com/calagator/calagator/blob/master/CONTRIBUTORS.md) in the main code repository for a complete list of contributors.
