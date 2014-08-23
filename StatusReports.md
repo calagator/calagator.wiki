@@ -3,7 +3,7 @@ Code Sprint Status Reports
 **Labels:**Phase-Requirements,Phase-Implementation,Featured
 
 This page describes the code sprints that helped build Calagator. Earlier on, we would have many people meet together at a venue for big, formal code sprints, followed by sessions to massage the resulting code into something we could deploy. Later on, development shifted towards individuals or smaller teams of volunteers working separately at informal hacking sessions.
-
+-   [July 26, 2014](#July_26_2014)
 -   [June 7, 2011](#June_7__2011)
 -   [May 2, 2011](#May_2__2011)
 -   [October 30, 2010](#October_30__2010)
