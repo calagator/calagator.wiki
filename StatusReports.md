@@ -38,7 +38,7 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 -   [February 2, 2008](#February_2__2008)
 -   [January 19, 2008](#January_19__2008)
 # July 26,2014
-=Audrey:
+Audrey:
 Start with intros:
 
  - Name,
