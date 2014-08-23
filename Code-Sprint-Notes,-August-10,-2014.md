@@ -4,7 +4,7 @@
 * Natalie Blackburn
 * Maureen Dugan
 * Mary Anne Thygesen
-* Audrey Eschwright
+* Audrey Eschright
 * Micah
 * Donald
 * Michael
