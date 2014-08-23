@@ -37,6 +37,102 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 -   [February 16, 2008](#February_16__2008)
 -   [February 2, 2008](#February_2__2008)
 -   [January 19, 2008](#January_19__2008)
+# July 26,2014
+=Audrey:
+Start with intros:
+
+ - Name,
+ - Interest in Calagator
+ - Skill to contribute
+
+Audrey:
+Started project, feels gratitude 
+Brings sense of history
+
+Maureen
+epicodus grad, into ruby
+Coding on the weekends
+
+Jen: Learned ruby
+Coding on the weekends
+Really like calagator
+
+Dale
+Chance to contribute to a bigger project
+Ruby/Rails
+
+Mark: Epicodus Grad
+Ruby/Rails
+Docs
+
+Bryan:
+Ruby, worked on calagator long ago
+
+Reid:
+Discuss future directions
+Coordinating UX work
+Clearer understanding of open issues, triage
+
+alorente:
+Mostly here because Shawna asked him
+
+Shawna
+Portland Code School grad
+Likes Calagator, large part of how I got involved in Portland tech community
+
+Audrey:
+Original goals:
+Not be beholden to Google
+Educational experience
+Reid:
+To have something usable at the end of each sprint
+A: Lead to having a nicely sorted stack of ideas to feed into future sprints.
+
+Reid:
+Calagator solves the mass of uncoordinated tech events by provdining a central location for publicizing those
+some events might be imported from some other initial source
+Eventually realized that as Cal gained momentum the import features were less important, Cal stood on its own as the source of record.
+Figuring out how to customize the graphics so other cities can port and customize easier
+
+Eric:
+Would like to dockerize calagator to make it easier for deployment/development accessibility
+and/or optimize front end layout
+
+
+
+Code Sprint Outcomes
+
+Brian & Dale: Search features: Sunspot and Solr, reviewed decisions made for which search engine to use for searches. The tests were passing at the beginning (shouldn't have been).
+
+Reid, Natalie, Eric, Shawna: UX Discussion Move to single code base for mobile and desktop which is responsive to device width. 
+1. Improve filtering
+2. Add faceted search approach
+3. Calagator Front page different from Event listing page. Resolve/troubleshoot. No need for a separate search results page
+4. Add infinite scrolling to front page
+5. Created a list of tasks/features to add to the issues
+
+Maureen & Audrey: 
+Removing Upcoming API
+There were code examples that were vague - some hacks to make Upcoming work didn't have a defined end point, although the comments referred to their start.
+There may be some Gemfile control issues that Audrey is looking into more
+
+Andrew: Removed skipped tests
+
+Mark: created friendly URL's for venue/event tags; redirected machine_tags to root_url
+
+Eric researched Docker. Potential hangup: need to have access to calagator source code on host machine (easy to do on ubuntu; not necessarily so simple on other os).
+
+
+Next Steps:
+Next Code Sprint, Sunday August 10
+
+http://calagator.org/events/1250466706
+
+Follow Up before next event:
+Keep on posting issues!
+
+Reviewed the PR's from the afternoon
+
 
 # June 7, 2011
 
