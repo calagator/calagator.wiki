@@ -44,6 +44,6 @@ Suggested by Igal:
 
 > *4. Blog* http://calagator.wordpress.com/
 
-> *5. Issue tracker*~~ http://code.google.com/p/calagator/issues/list~~
+> *5. Issue tracker* http://code.google.com/p/calagator/issues/list
 
 CONTENT UPDATES NEEDED
