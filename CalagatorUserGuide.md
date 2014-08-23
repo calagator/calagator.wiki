@@ -38,7 +38,7 @@ Suggested by Igal:
 
 > *1. Why get involved?* Caring team, open structure, and flexible development plan.
 
-> *2. Code sprints* Alternate Saturdays from May 24, 10am-6pm) at http://www.cubespacepdx.com
+> *2. Code sprints* Alternate Saturdays from May 24, 10am-6pm) ~~at http://www.cubespacepdx.com~~
 
 > *3. Mailing list* http://groups.google.com/group/pdx-tech-calendar
 
