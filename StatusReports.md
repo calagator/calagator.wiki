@@ -41,6 +41,23 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 -   [February 2, 2008](#February_2__2008)
 -   [January 19, 2008](#January_19__2008)
 
+#August 23, 2014
+## Participants:
+* Reid
+* Audrey
+* Shawna
+* Natalie
+* Rob
+* Benjamin
+* Fred
+* Mary Anne
+
+## What we worked on:
+* Reid worked with Fred to fix event ordering issues in search. #165 
+* Natalie and Shawna worked on creating a database seed task with venue data. Next task: do the same for events.
+* Audrey added a code of conduct for the project to our wiki #142 
+* We also helped three new participants set up the project for development.
+
 #August 10, 2014
 ## Participants
 * Reid
