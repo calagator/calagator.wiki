@@ -4,6 +4,7 @@ Code Sprint Status Reports
 
 This page describes the code sprints that helped build Calagator. Earlier on, we would have many people meet together at a venue for big, formal code sprints, followed by sessions to massage the resulting code into something we could deploy. Later on, development shifted towards individuals or smaller teams of volunteers working separately at informal hacking sessions.
 
+-   [October 18, 2014] (#October 18, 2014)
 -   [August 23, 2014] (#August 23, 2014)
 -   [August 10, 2014] (#August 10, 2014)
 -   [July 26, 2014](#July_26_2014)
@@ -40,6 +41,17 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 -   [February 16, 2008](#February_16__2008)
 -   [February 2, 2008](#February_2__2008)
 -   [January 19, 2008](#January_19__2008)
+
+#October 18, 2014
+## Participants:
+* Shawna
+* Tina
+* Mary Anne
+* Kellie
+* Maureen
+## What we worked on:
+*Mary Anne and Kellie worked on setting up development environment. More info is need for setting up SQLlite the first time. 
+
 
 #August 23, 2014
 ## Participants:
