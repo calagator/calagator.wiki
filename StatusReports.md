@@ -47,10 +47,11 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 * Shawna
 * Tina
 * Mary Anne
-* Kellie
+* Kelly
 * Maureen
+
 ## What we worked on:
-*Mary Anne and Kellie worked on setting up development environment. More info is need for setting up SQLlite the first time. 
+*Mary Anne and Kelly worked on setting up development environment. More info is need for setting up SQLlite the first time. 
 
 
 #August 23, 2014
