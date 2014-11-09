@@ -8,7 +8,6 @@
 - Jonathan Hinkle (@hynkle)
 - Benjamin
 - Eli
-- Guy
 - Jennifer
 
 # Work
