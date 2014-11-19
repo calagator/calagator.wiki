@@ -10,6 +10,7 @@ Article Name | Current Flag
 [CalagatorOutsidePortland](CalagatorOutsidePortland) | CONTENT UPDATES NEEDED
 [CalagatorProjectDescriptionForHomePage](CalagatorProjectDescriptionForHomePage) | INITIAL REVIEW NEEDED
 [CalagatorUserGuide](CalagatorUserGuide) | CONTENT UPDATES NEEDED
+[Code Sprint Notes and Status Reports](Code Sprint Notes and Status Reports)| ACCEPTED REVIEW @shawnacscott
 [Contributors](Contributors) | UPDATED 8/14/14
 [DataSourceModels](DataSourceModels) | CONTENT UPDATES NEEDED
 [DevelopmentSoftware](DevelopmentSoftware) | CONTENT UPDATES NEEDED
@@ -37,5 +38,5 @@ Article Name | Current Flag
 [Preventing-Spam](Preventing-Spam) | INITIAL REVIEW NEEDED
 [RecurringEvents](RecurringEvents) | INITIAL REVIEW NEEDED
 [Roadmap](Roadmap) | INITIAL REVIEW NEEDED
-[StatusReports](StatusReports) | CONTENT UPDATES NEEDED
+[StatusReports](StatusReports) | RENAMED #Code Sprint Notes and Status Reports
 [TimeEdgeCasesAndZones](TimeEdgeCasesAndZones) | INITIAL REVIEW NEEDED
