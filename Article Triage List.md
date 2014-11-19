@@ -38,5 +38,5 @@ Article Name | Current Flag
 [Preventing-Spam](Preventing-Spam) | INITIAL REVIEW NEEDED
 [RecurringEvents](RecurringEvents) | INITIAL REVIEW NEEDED
 [Roadmap](Roadmap) | INITIAL REVIEW NEEDED
-[StatusReports](StatusReports) | RENAMED [Code Sprint Notes and Status Reports](#Code Sprint Notes and Status Reports)
+[StatusReports](StatusReports) | RENAMED Code Sprint Notes and Status Reports
 [TimeEdgeCasesAndZones](TimeEdgeCasesAndZones) | INITIAL REVIEW NEEDED
