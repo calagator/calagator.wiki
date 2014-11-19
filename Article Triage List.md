@@ -19,7 +19,7 @@ Article Name | Current Flag
 [EmailTemplate](EmailTemplate) | INITIAL REVIEW NEEDED
 [EventDuplication](EventDuplication) | INITIAL REVIEW NEEDED
 [FAQ](FAQ) | CONTENT UPDATES NEEDED
-[Founding Statement of Purpose](Founding Statement of Purpose) | renamed Founding Statement of Purpose from CalendarNeeds, cleaned up
+[Founding Statement of Purpose](Founding Statement of Purpose) | RENAMED Founding Statement of Purpose from CalendarNeeds, cleaned up @aeschright
 [GeocodingAndMapping](GeocodingAndMapping) | INITIAL REVIEW NEEDED
 [hCalendar](hCalendar) | INITIAL REVIEW NEEDED
 [Home](Home) | INITIAL REVIEW NEEDED
