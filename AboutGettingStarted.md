@@ -1,5 +1,3 @@
-About and Get Started text for the site
-
 # Hi There.
 
 Calagator is a unified calendar for the technology community of Portland, Oregon. We are an all-volunteer effort and encourage anyone to import, create, and edit events.
@@ -12,13 +10,13 @@ Please:
 
 ## About Us
 
-What
+**What**
 
 Calagator is a unified calendar for the technology community of Portland, Oregon. We are an all-volunteer effort and encourage anyone to import, create, and edit events. Calagator also refers to the open source software running this site.
 
 Calagator aggregates events so that users can visit a single source to discover interesting activities. Event planners use Calagator to check for possible scheduling conflicts, allowing them to make smarter decisions. Many people check it to find out what they could do this evening.
 
-Who
+**Who**
 
 Calagator grew from a broad technology community discussion about how we find and share local events. The Calagator project started in January 2008 with the formation of a mailing list, followed by an initial code sprint a few weeks later. We chose to build a public, non-commercial software project and website for sharing events.
 
@@ -80,4 +78,4 @@ Bugs!
 
 Contribute code! Calagator is a Ruby on Rails web application that can be run on any platform, including strange & exotic platforms from the far PNW. (Redmond, WA.) You can find more details on downloading the source and contributing on the [README](https://github.com/calagator/calagator). Calagator will not run well on a shared hosting account, so we recommend sticking to local development unless you intend to deploy it in a production environment.
 
-INITIAL REVIEW NEEDED
+REVIEWED BY nblackburn87 12/06/14
