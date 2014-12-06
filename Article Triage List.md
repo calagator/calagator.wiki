@@ -3,7 +3,7 @@ Current status of wiki pages
 Article Name | Current Flag
 -------------|-------------
 [_Sidebar](_Sidebar) | INITIAL REVIEW NEEDED
-[AboutGettingStarted](AboutGettingStarted) | INITIAL REVIEW NEEDED
+[AboutGettingStarted](AboutGettingStarted) | ACCEPTED REVIEW nblackburn87
 [Asset-Pipeline-Theme-Upgrade](Asset-Pipeline-Theme-Upgrade) | SUGGESTED DELETION
 [CalagatorImportFormats](CalagatorImportFormats) | CONTENT UPDATES NEEDED
 [CalagatorInTheWild](CalagatorInTheWild) | CONTENT UPDATES NEEDED
