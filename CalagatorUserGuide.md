@@ -39,7 +39,7 @@ Edit link is near the far right side of the page. Clicking should provide a stan
 
 > *1. Why get involved?* Caring team, open structure, and flexible development plan.
 
-> *2. Code Sprints* Announced on Calagator ahead of the event. Often on a bi-monthly schedule. Various tech locations around town have been gracious enough to host Code Sprints.
+> *2. Code Sprints* Announced on Calagator ahead of the event as well as on the mailing list. Often on a bi-monthly schedule. Various tech locations around town have been gracious enough to host Code Sprints.
 
 > *3. Mailing list* http://groups.google.com/group/pdx-tech-calendar
 
