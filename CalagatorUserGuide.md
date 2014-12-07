@@ -30,7 +30,8 @@ Suggested by Igal:
 
 ## C. Managing content
 
-> *1. Editing events and venues when plans change or to improve content quality* TBD
+> *1. Editing events and venues when plans change or to improve content quality* **Events \> edit \>**
+Edit link is near the far right side of the page. Clicking should provide a standard form pre-loaded with current information about the event you wish to edit.
 
 > *2. Pruning duplicates* TBD
 
@@ -38,12 +39,12 @@ Suggested by Igal:
 
 > *1. Why get involved?* Caring team, open structure, and flexible development plan.
 
-> *2. Code sprints* Alternate Saturdays from May 24, 10am-6pm) ~~at http://www.cubespacepdx.com~~
+> *2. Code Sprints* Announced on Calagator ahead of the event. Often on a bi-monthly schedule. Various tech locations around town have been gracious enough to host Code Sprints.
 
 > *3. Mailing list* http://groups.google.com/group/pdx-tech-calendar
 
 > *4. Blog* http://calagator.wordpress.com/
 
-> *5. Issue tracker* http://code.google.com/p/calagator/issues/list
+> *5. Issue tracker* https://github.com/calagator/calagator/issues
 
-CONTENT UPDATES NEEDED
+CONTENT UPDATES NEEDED (Duplicate Pruning), REVIEWED nblackburn87 12/06/14
