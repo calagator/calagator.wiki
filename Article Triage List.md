@@ -3,13 +3,13 @@ Current status of wiki pages
 Article Name | Current Flag
 -------------|-------------
 [_Sidebar](_Sidebar) | INITIAL REVIEW NEEDED
-[AboutGettingStarted](AboutGettingStarted) | ACCEPTED REVIEW nblackburn87
+[AboutGettingStarted](AboutGettingStarted) | ACCEPTED REVIEW @nblackburn87
 [Asset-Pipeline-Theme-Upgrade](Asset-Pipeline-Theme-Upgrade) | SUGGESTED DELETION
 [CalagatorImportFormats](CalagatorImportFormats) | CONTENT UPDATES NEEDED
 [CalagatorInTheWild](CalagatorInTheWild) | CONTENT UPDATES NEEDED
 [CalagatorOutsidePortland](CalagatorOutsidePortland) | CONTENT UPDATES NEEDED
 [CalagatorProjectDescriptionForHomePage](CalagatorProjectDescriptionForHomePage) | INITIAL REVIEW NEEDED
-[CalagatorUserGuide](CalagatorUserGuide) | CONTENT UPDATES NEEDED
+[CalagatorUserGuide](CalagatorUserGuide) | CONTENT UPDATES NEEDED (Duplicate Pruning) @nblackburn87
 [Code Sprint Notes and Status Reports](Code Sprint Notes and Status Reports)| ACCEPTED REVIEW @shawnacscott
 [Contributors](Contributors) | UPDATED 8/14/14
 [DataSourceModels](DataSourceModels) | CONTENT UPDATES NEEDED
