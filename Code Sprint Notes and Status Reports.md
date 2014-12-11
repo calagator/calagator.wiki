@@ -4,6 +4,7 @@ Code Sprint Status Reports
 
 This page describes the code sprints that helped build Calagator. Earlier on, we would have many people meet together at a venue for big, formal code sprints, followed by sessions to massage the resulting code into something we could deploy. Later on, development shifted towards individuals or smaller teams of volunteers working separately at informal hacking sessions.
 
+-   [December 6, 2014](#december-6-2014)
 -   [November 8, 2014](#november-8-2014) 
 -   [October 18, 2014](#october-18-2014) 
 -   [August 23, 2014](#august-23-2014) 
@@ -42,6 +43,64 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 -   [February 16, 2008](#february-16-2008)
 -   [February 2, 2008](#february-2-2008)
 -   [January 19, 2008](#january-19-2008)
+
+#December 6, 2014
+## Participants
+- [Shawna Scott][shawna]
+- [JJ][jj]
+- [Sumana][sumana]
+- Reid
+- [Micah][micah]
+- [Jesse][jesse]
+- [benstreb][benstreb]
+- [Maureen][maureen]
+- [Jonathan][jonathan]
+
+## Work
+
+Issue [#231](https://github.com/calagator/calagator/issues/231), updating specs from "should" syntax to "expect" syntax, was closed by JJ with [#246](https://github.com/calagator/calagator/issues/246),.
+
+Work in progress on Issue [#259](https://github.com/calagator/calagator/issues/259) (Settings reader)  was committed by Maureen. Credit to Maureen, Jesse, and benstreb.
+
+Issue [#221](https://github.com/calagator/calagator/issues/221) was partially reviewed by Shawna. 
+
+Issue [#256](https://github.com/calagator/calagator/issues/256), extract Event::Cloner, was filed, closed, and merged. Micah and Jesse.
+
+Issue [#257](https://github.com/calagator/calagator/issues/257), fix latitude validation, was filed, closed, and merged. Jonathan and Jesse.
+
+Pull requests [#254](https://github.com/calagator/calagator/issues/254) (tag icon improvements) and [#255](https://github.com/calagator/calagator/issues/255) (iCal rendering cleanup) were filed. 
+
+##New Issues
+
+Issue [#249](https://github.com/calagator/calagator/issues/249)  addresses a feature request giving users the ability to easily see previous/past events. Split out from [#245](https://github.com/calagator/calagator/issues/245) by Sumana.
+
+Issue [#250](https://github.com/calagator/calagator/issues/250)  discusses making it easier for users to import/approve recurring events. One idea is a an "Add a recurring event" option in the console that asks for an email address. Each week the site emails the user to ask "is this event happening?" And if the user replies yes (via email), the site publishes it. Split out from [#245](https://github.com/calagator/calagator/issues/245) by Sumana.
+
+Issue [#251](https://github.com/calagator/calagator/issues/251) addresses improving the importing of events from Meetup. Possibly related to [#16] in that creating a sensible default end time could fix the endtime import issue. Reid mentioned it may be an easy/beginner task. Split out from [#245](https://github.com/calagator/calagator/issues/245) by Sumana.
+
+Issue [#252](https://github.com/calagator/calagator/issues/252) is a feature request for better scrapbooking of event artifacts in order to improve community documentation of past events. Split out from [#245](https://github.com/calagator/calagator/issues/245) by Sumana.
+
+Issue [#253](https://github.com/calagator/calagator/issues/253) is a feature request from Shawna for the ability to create and import events in bulk. 
+
+Issue [#244](https://github.com/calagator/calagator/issues/244), dropping Ruby 1.9 and 2.0 support, was fleshed out a bit more by the group. 
+
+Group shared understanding around the necessary Rails upgrade, user access models, recurring events/import workflow, and user experience improvements.
+
+## Next Time
+
+The next code sprint will be [Saturday January 3, 2015](http://calagator.org/events/1250467460).
+
+[shawna]: https://github.com/shawnacscott
+[jj]: https://github.com/jjidt
+[sumana]: https://github.com/brainwane
+[micah]: https://github.com/botandrose
+[jesse]: https://github.com/jc00ke
+[maureen]: https://github.com/moedu23
+[benstreb]: https://github.com/benstreb
+[jonathan]: https://github.com/hynkle
+[jim]: https://github.com/jwithington
+
+*Notes compiled from Issue [#238](https://github.com/calagator/calagator/issues/238)* by [Jim][jim]
 
 #November 8, 2014
 ## Participants
