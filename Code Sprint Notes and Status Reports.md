@@ -4,44 +4,44 @@ Code Sprint Status Reports
 
 This page describes the code sprints that helped build Calagator. Earlier on, we would have many people meet together at a venue for big, formal code sprints, followed by sessions to massage the resulting code into something we could deploy. Later on, development shifted towards individuals or smaller teams of volunteers working separately at informal hacking sessions.
 
--   [November 8, 2014] (#November 8, 2014)
--   [October 18, 2014] (#October 18, 2014)
--   [August 23, 2014] (#August 23, 2014)
--   [August 10, 2014] (#August 10, 2014)
--   [July 26, 2014](#July_26_2014)
--   [June 7, 2011](#June_7__2011)
--   [May 2, 2011](#May_2__2011)
--   [October 30, 2010](#October_30__2010)
--   [May 8, 2010](#May_8__2010)
--   [December 12, 2009](#December_12__2009)
--   [February 21, 2009](#February_21__2009)
--   [January 31, 2009](#January_31__2009)
--   [January 24, 2009](#January_24__2009)
--   [December 20th, 2008](#December_20th__2008)
--   [December 4, 2008](#December_4__2008)
--   [November 15, 2008](#November_15__2008)
--   [October 25, 2008](#October_25__2008)
--   [October 11, 2008](#October_11__2008)
--   [September 20, 2008](#September_20__2008)
--   [July 19, 2008](#July_19__2008)
--   [July 12, 2008](#July_12__2008)
--   [July 3, 2008](#July_3__2008)
--   [June 21, 2008](#June_21__2008)
--   [June 18, 2008](#June_18__2008)
--   [June 7, 2008](#June_7__2008)
--   [May 24, 2008](#May_24__2008)
--   [May 10, 2008](#May_10__2008)
--   [May 7, 2008](#May_7__2008)
--   [April 12, 2008](#April_12__2008)
--   [April 9, 2008](#April_9__2008)
--   [April 3, 2008](#April_3__2008)
--   [April 2, 2008](#April_2__2008)
--   [March 15, 2008](#March_15__2008)
--   [March 2, 2008](#March_2__2008)
--   [March 1, 2008](#March_1__2008)
--   [February 16, 2008](#February_16__2008)
--   [February 2, 2008](#February_2__2008)
--   [January 19, 2008](#January_19__2008)
+-   [November 8, 2014](#november-8-2014) 
+-   [October 18, 2014](#october-18-2014) 
+-   [August 23, 2014](#august-23-2014) 
+-   [August 10, 2014](#august-10-2014) 
+-   [July 26, 2014](#july-26-2014)
+-   [June 7, 2011](#june-7-2011)
+-   [May 2, 2011](#may-2-2011)
+-   [October 30, 2010](#october-30-2010)
+-   [May 8, 2010](#may-8-2010)
+-   [December 12, 2009](#december-12-2009)
+-   [February 21, 2009](#february-21-2009)
+-   [January 31, 2009](#january-31-2009)
+-   [January 24, 2009](#january-24-2009)
+-   [December 20, 2008](#december-20-2008)
+-   [December 4, 2008](#december-4-2008)
+-   [November 15, 2008](#november-15-2008)
+-   [October 25, 2008](#october-25-2008)
+-   [October 11, 2008](#october-11-2008)
+-   [September 20, 2008](#september-20-2008)
+-   [July 19, 2008](#july-19-2008)
+-   [July 12, 2008](#july-12-2008)
+-   [July 3, 2008](#july-3-2008)
+-   [June 21, 2008](#june-21-2008)
+-   [June 18, 2008](#june-18-2008)
+-   [June 7, 2008](#june-7-2008)
+-   [May 24, 2008](#may-24-2008)
+-   [May 10, 2008](#may-10-2008)
+-   [May 7, 2008](#may-7-2008)
+-   [April 12, 2008](#april-12-2008)
+-   [April 9, 2008](#april-9-2008)
+-   [April 3, 2008](#april-3-2008)
+-   [April 2, 2008](#april-2-2008)
+-   [March 15, 2008](#march-15-2008)
+-   [March 2, 2008](#march-2-2008)
+-   [March 1, 2008](#march-1-2008)
+-   [February 16, 2008](#february-16-2008)
+-   [February 2, 2008](#february-2-2008)
+-   [January 19, 2008](#january-19-2008)
 
 #November 8, 2014
 ## Participants
@@ -164,7 +164,7 @@ We decided the next code sprint will be Saturday, December 6, 2014.
 
 Discussed setting up a new sprint. Decided on Saturday, August 23, 2014 at Elemental.
 
-# July 26,2014
+# July 26, 2014
 Audrey:
 Start with intros:
 
@@ -497,7 +497,7 @@ Audrey, Jesse, and Simon worked on: (a) parsing the description from the latest 
 
 Jason, Morgan, and Neil explored Calagator and began to configure Morgan's machine.
 
-# December 20th, 2008
+# December 20, 2008
 
 Huge thanks to our code sprinters that braved ice, snow, and howling winds of the Snowpocalypse: Steve Morris, Ben Hengst and Igal Koshevoy.
 
@@ -560,7 +560,7 @@ Researched [VObject](http://vobject.skyhouseconsulting.com/): A Python-based lib
 
 RUNT
 
-Researched [Runt](http://runt.rubyforge.org/): A Ruby Gem that provides a way to define and retrieve recurring event series. It may be a good way to for representing recurrence internally within Calagator. If paired with some library that can just extract the iCalendar data fields like the RRULE, the Runt library be used to add recurrence support.
+Researched [Runt](http://rubygems.org/gems/runt/): A Ruby Gem that provides a way to define and retrieve recurring event series. It may be a good way to for representing recurrence internally within Calagator. If paired with some library that can just extract the iCalendar data fields like the RRULE, the Runt library be used to add recurrence support.
 
 RECURRENCE UI
 
@@ -980,7 +980,7 @@ Thanks to today's participants: Igal, Justin, Audrey, Chris, Joe, Reid, SamK. We
 
 Reid verified that OTBC calendar import works (Issue 17).
 
-Reid showed us a [wire frame](http://pdx-tech-calendar.googlegroups.com/web/CalagatorIA.pdf?gda=F-tyTUAAAAAKZ9ULEszO6-GELsLvic47FIB50A_zRwcUdVzWR7Loa2G1qiJ7UbTIup-M2XPURDQGu2ezmH8qfnVfFu649F-r) that he created for the calendar.
+Reid showed us a [wire frame](http://pdx-tech-calendar.googlegroups.com/web/CalagatorIA.pdf?gda=F-tyTUAAAAAKZ9ULEszO6-GELsLvic47FIB50A_zRwcUdVzWR7Loa2G1qiJ7UbTIup-M2XPURDQGu2ezmH8qfnVfFu649F-r) (*note: broken link*) that he created for the calendar.
 
 Reid worked on the Event Display page, including embedding hCard markup for venues
 
