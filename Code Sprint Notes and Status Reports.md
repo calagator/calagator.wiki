@@ -49,7 +49,7 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 - [Shawna Scott][shawna]
 - [JJ][jj]
 - [Sumana][sumana]
-- Reid
+- [Reid][reid]
 - [Micah][micah]
 - [Jesse][jesse]
 - [benstreb][benstreb]
@@ -58,7 +58,7 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 
 ## Work
 
-Issue [#231](https://github.com/calagator/calagator/issues/231), updating specs from "should" syntax to "expect" syntax, was closed by JJ with [#246](https://github.com/calagator/calagator/issues/246),.
+Issue [#231](https://github.com/calagator/calagator/issues/231), updating specs from "should" syntax to "expect" syntax, was closed by JJ with [#246](https://github.com/calagator/calagator/issues/246).
 
 Work in progress on Issue [#259](https://github.com/calagator/calagator/issues/259) (Settings reader)  was committed by Maureen. Credit to Maureen, Jesse, and benstreb.
 
@@ -68,13 +68,13 @@ Issue [#256](https://github.com/calagator/calagator/issues/256), extract Event::
 
 Issue [#257](https://github.com/calagator/calagator/issues/257), fix latitude validation, was filed, closed, and merged. Jonathan and Jesse.
 
-Pull requests [#254](https://github.com/calagator/calagator/issues/254) (tag icon improvements) and [#255](https://github.com/calagator/calagator/issues/255) (iCal rendering cleanup) were filed. 
+Pull requests [#254](https://github.com/calagator/calagator/issues/254) (tag icon improvements) and [#255](https://github.com/calagator/calagator/issues/255) (iCal rendering cleanup) were filed. Reid and Micah, respectively. 
 
 ##New Issues
 
 Issue [#249](https://github.com/calagator/calagator/issues/249)  addresses a feature request giving users the ability to easily see previous/past events. Split out from [#245](https://github.com/calagator/calagator/issues/245) by Sumana.
 
-Issue [#250](https://github.com/calagator/calagator/issues/250)  discusses making it easier for users to import/approve recurring events. One idea is a an "Add a recurring event" option in the console that asks for an email address. Each week the site emails the user to ask "is this event happening?" And if the user replies yes (via email), the site publishes it. Split out from [#245](https://github.com/calagator/calagator/issues/245) by Sumana.
+Issue [#250](https://github.com/calagator/calagator/issues/250)  discusses making it easier for users to import/approve recurring events. One idea: an "Add a recurring event" option in the console that asks for an email address. Each week the site emails the user to ask "is this event happening?" If the user replies yes (via email), the site publishes it. Split out from [#245](https://github.com/calagator/calagator/issues/245) by Sumana.
 
 Issue [#251](https://github.com/calagator/calagator/issues/251) addresses improving the importing of events from Meetup. Possibly related to [#16] in that creating a sensible default end time could fix the endtime import issue. Reid mentioned it may be an easy/beginner task. Split out from [#245](https://github.com/calagator/calagator/issues/245) by Sumana.
 
@@ -99,6 +99,7 @@ The next code sprint will be [Saturday January 3, 2015](http://calagator.org/eve
 [benstreb]: https://github.com/benstreb
 [jonathan]: https://github.com/hynkle
 [jim]: https://github.com/jwithington
+[reid]: https://github.com/reidab
 
 *Notes compiled from Issue [#238](https://github.com/calagator/calagator/issues/238)* by [Jim][jim]
 
