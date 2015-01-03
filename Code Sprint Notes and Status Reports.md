@@ -45,6 +45,19 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 -   [February 2, 2008](#february-2-2008)
 -   [January 19, 2008](#january-19-2008)
 
+#January 3, 2015
+## Participants
+- [Sumana][sumana]
+- ?
+
+## Work
+
+Cleaned up spam from the OSBridge wiki and [improved the list of non-permitted URLs](http://opensourcebridge.org/wiki/MediaWiki:Spam-blacklist) to prevent future spam.
+
+##New Issues
+
+##Next Time
+
 #December 6, 2014
 ## Participants
 - [Shawna Scott][shawna]
