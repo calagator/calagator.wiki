@@ -56,6 +56,8 @@ Cleaned up spam from the OSBridge wiki and [improved the list of non-permitted U
 
 Improved [the OSBridge speaker outreach page](http://stumptownsyndicate.org/wiki/Open_Source_Bridge/2015/Speaker_Outreach).
 
+Started a draft for [an OSB update blog post](http://etherpad.stumptownsyndicate.org/p/osb15-jan3-update-post).
+
 ##New Issues
 
 ##Next Time
