@@ -54,6 +54,8 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 
 Cleaned up spam from the OSBridge wiki and [improved the list of non-permitted URLs](http://opensourcebridge.org/wiki/MediaWiki:Spam-blacklist) to prevent future spam.
 
+Improved [the OSBridge speaker outreach page](http://stumptownsyndicate.org/wiki/Open_Source_Bridge/2015/Speaker_Outreach).
+
 ##New Issues
 
 ##Next Time
