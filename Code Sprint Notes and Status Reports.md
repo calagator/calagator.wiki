@@ -47,16 +47,13 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 
 #January 3, 2015
 ## Participants
-- [Sumana][sumana]
-- ?
+
+- [Matt][matt]
+- [Maureen][maureen]
 
 ## Work
 
-Cleaned up spam from the OSBridge wiki and [improved the list of non-permitted URLs](http://opensourcebridge.org/wiki/MediaWiki:Spam-blacklist) to prevent future spam.
 
-Improved [the OSBridge speaker outreach page](http://stumptownsyndicate.org/wiki/Open_Source_Bridge/2015/Speaker_Outreach).
-
-Started a draft for [an OSB update blog post](http://etherpad.stumptownsyndicate.org/p/osb15-jan3-update-post).
 
 ##New Issues
 
@@ -118,6 +115,7 @@ The next code sprint will be [Saturday January 3, 2015](http://calagator.org/eve
 [jonathan]: https://github.com/hynkle
 [jim]: https://github.com/jwithington
 [reid]: https://github.com/reidab
+[matt]: https://github.com/winescout
 
 *Notes compiled from Issue [#238](https://github.com/calagator/calagator/issues/238)* by [Jim][jim]
 
