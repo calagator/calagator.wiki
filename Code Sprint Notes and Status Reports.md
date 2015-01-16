@@ -48,16 +48,32 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 #January 3, 2015
 ## Participants
 
+- [Chance][chance]
+- [Jim][jim]
+- [Jennifer][jennifer]
+- [Mason][mason]
 - [Matt][matt]
 - [Maureen][maureen]
+- [Reid][reid]
 
 ## Work
 
+New participants got working development environments set up with little issue.
 
+Maureen and Matt began work on [#274](https://github.com/calagator/calagator/pull/274) to address [#158](https://github.com/calagator/calagator/issues/158). This adds the Figaro gem to replace our homegrown SettingsReader and SecretsReader classes with an alternative that can read configuration from environment variables.
+
+Reid reviewed [#272](https://github.com/calagator/calagator/pull/272), a refactoring of Source and SourceParser
+
+Mason introduced [#275](https://github.com/calagator/calagator/pull/275), which replaces the JavaScript time pickers with a newer alternative that provides a better user experience.
 
 ##New Issues
 
 ##Next Time
+
+[matt]: https://github.com/winescout
+[chance]: https://github.com/pdxchance
+[jennifer]: https://github.com/jenmccarthy
+[mason]: https://github.com/medemas]
 
 #December 6, 2014
 ## Participants
@@ -115,7 +131,7 @@ The next code sprint will be [Saturday January 3, 2015](http://calagator.org/eve
 [jonathan]: https://github.com/hynkle
 [jim]: https://github.com/jwithington
 [reid]: https://github.com/reidab
-[matt]: https://github.com/winescout
+
 
 *Notes compiled from Issue [#238](https://github.com/calagator/calagator/issues/238)* by [Jim][jim]
 
