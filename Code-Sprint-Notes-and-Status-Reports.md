@@ -47,9 +47,13 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 -   [January 19, 2008](#january-19-2008)
 
 #February 7, 2015
-Particpants:
+Participants:
+Audrey, Micah, James K., Maureen, Shawna, Adam, Ryan McC, Aaron, Jason, Alex, Mary Anne, Dustin, Rob
 
 Projects:
+- Engineizing Calagator and creating a separate engine gem and calagator.org project
+- admin tools
+- discussion of theming
 
 #January 3, 2015
 ## Participants
