@@ -55,6 +55,28 @@ Projects:
 - admin tools
 - discussion of theming
 
+### What I did today
+I needed to update my Calagator fork on github. A lot of changes had happened since I forked it. I didn’t know what to do. Shawna helped me figure it out.
+Commands that I typed in a  terminal window while in the calagator directory to update a fork:
+
+add remote 
+git remote add name https://github.com/calagator/calagator
+git remote -v
+
+
+To work with remote
+rename remote (I missed spelled origin)
+git remote -v (gives names, how I found out I missed spelled origin)
+git remote help
+git remote rename orgin upstream (old name, new name)
+git pull upsteam master
+git push origin master
+
+It worked 
+git fetch 
+Mary Anne
+
+
 #January 3, 2015
 ## Participants
 
