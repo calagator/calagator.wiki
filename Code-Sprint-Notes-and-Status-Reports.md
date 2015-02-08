@@ -4,6 +4,7 @@ Code Sprint Status Reports
 
 This page describes the code sprints that helped build Calagator. Earlier on, we would have many people meet together at a venue for big, formal code sprints, followed by sessions to massage the resulting code into something we could deploy. Later on, development shifted towards individuals or smaller teams of volunteers working separately at informal hacking sessions.
 
+-   [February 7, 2015](#february-7-2015)
 -   [January 3, 2015](#january-3-2015)
 -   [December 6, 2014](#december-6-2014)
 -   [November 8, 2014](#november-8-2014) 
@@ -44,6 +45,11 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 -   [February 16, 2008](#february-16-2008)
 -   [February 2, 2008](#february-2-2008)
 -   [January 19, 2008](#january-19-2008)
+
+#February 7, 2015
+Particpants:
+
+Projects:
 
 #January 3, 2015
 ## Participants
