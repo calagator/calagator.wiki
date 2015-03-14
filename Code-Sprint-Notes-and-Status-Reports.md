@@ -51,11 +51,11 @@ Participants:
 Audrey, Micah, James K., Maureen, Shawna, Adam, Ryan McC, Aaron, Jason, Alex, Mary Anne, Dustin, Rob
 
 Projects:
-- Engineizing Calagator and creating a separate engine gem and calagator.org project
+- Engine-izing Calagator and creating a separate engine gem and calagator.org project
 - admin tools
 - discussion of theming
 
-### What I did today
+### What I did today (Mary Anne)
 I needed to update my Calagator fork on github. A lot of changes had happened since I forked it. I didn’t know what to do. Shawna helped me figure it out.
 Commands that I typed in a  terminal window while in the calagator directory to update a fork:
 
