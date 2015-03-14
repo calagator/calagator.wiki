@@ -59,6 +59,28 @@ Participants:
 - [Maureen][maureen]
 - [Reid][reid]
 
+### Work
+
+Micah worked on updates to [paper-trail-manager](https://github.com/fusion94/paper_trail_manager) to get ready for #180. Audrey and Reid worked on updating the servers to prepare for the impending merge of #314. Shawna took notes. Ariel worked on issue triage and identifying beginner-friendly issues. Eric worked on updating Vagrant to use a Docker engine. Amy and Maureen worked on things for other projects.
+
+### New Issues
+
+None
+
+### Next Time
+
+Things that would be useful:
+* More bug triage, especially in light of the impending Rails engine merge. Are bugs still relevant, fixed by the merge, in the right repo, etc.?
+* Update the README to have it make sense for the new engine format
+* Release Calagator as a non-pre gem
+* Any of our open issues!
+
+[amy][https://github.com/akf]
+[audrey][https://github.com/aeschright]
+[mary anne][https://github.com/maryannet]
+[ariel][https://github.com/arielspear]
+[eric][https://github.com/edrex]
+
 #February 7, 2015
 Participants:
 Audrey, Micah, James K., Maureen, Shawna, Adam, Ryan McC, Aaron, Jason, Alex, Mary Anne, Dustin, Rob
