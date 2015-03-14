@@ -5,6 +5,7 @@ Code Sprint Status Reports
 This page describes the code sprints that helped build Calagator. Earlier on, we would have many people meet together at a venue for big, formal code sprints, followed by sessions to massage the resulting code into something we could deploy. Later on, development shifted towards individuals or smaller teams of volunteers working separately at informal hacking sessions.
 
 -   [March 21, 2015](#march-21-2015)
+-   [February 21, 2015](#february-21-2015)
 -   [February 7, 2015](#february-7-2015)
 -   [January 3, 2015](#january-3-2015)
 -   [December 6, 2014](#december-6-2014)
@@ -80,6 +81,10 @@ Things that would be useful:
 [mary anne]: https://github.com/maryannet
 [ariel]: https://github.com/arielspear
 [eric]: https://github.com/edrex
+
+#February 21, 2015
+
+No notes were taken for this code sprint.
 
 #February 7, 2015
 Participants:
