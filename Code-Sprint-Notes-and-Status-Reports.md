@@ -75,11 +75,11 @@ Things that would be useful:
 * Release Calagator as a non-pre gem
 * Any of our open issues!
 
-[amy][https://github.com/akf]
-[audrey][https://github.com/aeschright]
-[mary anne][https://github.com/maryannet]
-[ariel][https://github.com/arielspear]
-[eric][https://github.com/edrex]
+[amy]: https://github.com/akf
+[audrey]: https://github.com/aeschright
+[mary anne]: https://github.com/maryannet
+[ariel]: https://github.com/arielspear
+[eric]: https://github.com/edrex
 
 #February 7, 2015
 Participants:
