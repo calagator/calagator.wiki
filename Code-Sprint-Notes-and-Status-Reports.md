@@ -166,16 +166,16 @@ Group shared understanding around the necessary Rails upgrade, user access model
 
 The next code sprint will be [Saturday January 3, 2015](http://calagator.org/events/1250467460).
 
-[shawna]: https://github.com/shawnacscott
-[jj]: https://github.com/jjidt
-[sumana]: https://github.com/brainwane
-[micah]: https://github.com/botandrose
-[jesse]: https://github.com/jc00ke
-[maureen]: https://github.com/moedu23
-[benstreb]: https://github.com/benstreb
-[jonathan]: https://github.com/hynkle
-[jim]: https://github.com/jwithington
-[reid]: https://github.com/reidab
+- [Shawna][shawna]: https://github.com/shawnacscott
+- [JJ][jj]: https://github.com/jjidt
+- [Sumana][sumana]: https://github.com/brainwane
+- [Micah][micah]: https://github.com/botandrose
+- [Jesse][jesse]: https://github.com/jc00ke
+- [Maureen][maureen]: https://github.com/moedu23
+- [Ben][benstreb]: https://github.com/benstreb
+- [Jonathan][jonathan]: https://github.com/hynkle
+- [Jim][jim]: https://github.com/jwithington
+- [Reid][reid]: https://github.com/reidab
 
 
 *Notes compiled from Issue [#238](https://github.com/calagator/calagator/issues/238)* by [Jim][jim]
