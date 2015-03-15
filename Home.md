@@ -2,6 +2,10 @@
 
 This documentation has been recently moved, and is in the process of being reformatted and updated.
 
+### Get oriented
+
+See what we've been up to recently by checking out our recent [code sprint notes](Code-Sprint-Notes-and-Status-Reports). See what still needs to be done by checking out [our issues](). Find a place to start in our [open issues](https://github.com/calagator/calagator/issues), on our [mailing list](https://groups.google.com/forum/#!forum/calagator-development), or on IRC (freenode#calagator).
+
 ### Contributing to documentation
 
 Current wiki documentation needs major review, reformatting, updating, and editing. All articles should be flagged at the bottom, indicating the current status of review.
