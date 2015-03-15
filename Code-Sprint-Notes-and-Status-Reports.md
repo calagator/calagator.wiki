@@ -59,6 +59,7 @@ Participants:
 - [Micah][micah]
 - [Maureen][maureen]
 - [Reid][reid]
+- Grant (?)
 
 ### Work
 
