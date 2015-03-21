@@ -68,15 +68,15 @@ Participants:
 
 * Finn, Michael, David, and Chris are first time contributors--thank you! 
 * Shawna worked on updating wiki notes, issue tracking triage, and paired with David on #324 (PR #337).
-* David worked on #324 (PR #337).
-* Reid worked on writing release notes since we have none since 2013, and merged #314! :tada: 
-* Audrey worked on server configuration for the #314 merge.
+* David worked on [#324](../issues/324) (PR [#337](../issues/337)).
+* Reid worked on writing release notes since we have none since 2013, and merged [#314](../issues/314)! :tada: 
+* Audrey worked on server configuration for the [#314](../issues/314) merge.
 * Chris and Finn worked on an [intermittent test failure](https://github.com/calagator/calagator/pull/308#issuecomment-84473336)
 * Michael got set up to contribute for next time.
 
 ### New Issues
 
-* #339
+* [#339](../issues/339)
 
 ### Next Time
 
