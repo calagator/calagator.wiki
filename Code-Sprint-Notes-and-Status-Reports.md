@@ -67,7 +67,7 @@ Participants:
 ### Work
 
 * Finn, Michael, David, and Chris are first time contributors--thank you! 
-* Shawna worked on updating wiki notes, issue tracking triage, and paired with David on #324 (PR #337).
+* Shawna worked on updating wiki notes, issue tracking triage, adding a note about ignoring the seed file in INSTALL.md with [PR #342](../pull/342), and paired with David on #324 (PR #337).
 * David worked on [#324](../issues/324) (PR [#337](../issues/337)).
 * Reid worked on writing release notes since we have none since 2013, and merged [#314](../issues/314)! :tada: 
 * Audrey worked on server configuration for the [#314](../issues/314) merge.
