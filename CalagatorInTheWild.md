@@ -8,7 +8,7 @@ Links to sites using Calagator:
 -   [Grand Rapids, MI DIY Community](http://cal.g-rad.org/)
 -   ~~[Salida Citizen (Salida, CO)](http://salidacitizen.net/)~~
 -   ~~[French Chicago](http://www.frenchchicago.com/)~~
--   [Corvalligator](http://corvalligator.org)
+-   ~~[Corvalligator](http://corvalligator.org)~~
 -   ~~[BendCal](http://bendcal.org)~~
 -   ~~[TechCLT](http://calendar.techclt.com/)~~
 -   [Tol-Calagator (Toledo)](http://tol-calagator.org/)
