@@ -1,8 +1,9 @@
 ### Using a Calagator Instance
 
+* [[Importing Events]]
+* [[Editing Event and Venue Information]]
 * [[Removing Duplicate Events and Venues]]
 * [[Removing Spam]]
-* [[Importing Events]]
 * [[Mobile Apps]]
 
 ### Running a Calagator Instance
