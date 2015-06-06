@@ -5,7 +5,7 @@
 
 ### Running a site
 
-* [[Preventing Spam]]
+* [[Preventing and Removing Spam]]
 * [[List of Calagator Instances|CalagatorInTheWild]]
 
 ### Contributing
