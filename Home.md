@@ -1,3 +1,6 @@
+## Code sprint attendees
+[Useful documentation tasks to work on](https://gist.github.com/shawnacscott/cda2e3066b29edeae7e3)
+
 ## Welcome to the Calagator wiki!
 
 This documentation has been recently moved, and is in the process of being reformatted and updated.
