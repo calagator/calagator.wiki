@@ -13,10 +13,16 @@
 * [[Supported Import Formats]]
 * [[List of Calagator Instances|CalagatorInTheWild]]
 
-### Contributing
-
-* [[How To Contribute To Calagator]]
-* [[How To Submit a Patch]]
-* [[Code Sprint Notes and Status Reports]]
-* [[Design Documentation]]
+### Contributing to Calagator
 * [[Code of Conduct]]
+* [[Site Gardening]]
+* [[Design|Contributing Design]]
+* [[Code|Contributing Code]]
+  * [[Setting Up a Development Environment]]
+  * [[Submitting a Pull Request]]
+  * [[Reviewing Pull Requests]]
+* [[Issues or Bugs|Contributing to the Issue Tracker]]
+  * [[Report an Issue]]
+  * [[Triage Issues]]
+* [[Documentation|Contributing Documentation]]
+* [[Code Sprint Notes and Status Reports]]
