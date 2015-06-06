@@ -6,7 +6,7 @@
 ### Running a site
 
 * [[Removing Duplicate Events and Venues]]
-* [[Preventing and Removing Spam]]
+* [[Preventing Spam]]
 * [[List of Calagator Instances|CalagatorInTheWild]]
 
 ### Contributing
