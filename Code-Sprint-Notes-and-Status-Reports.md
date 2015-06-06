@@ -53,6 +53,16 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 -   [January 19, 2008](#january-19-2008)
 
 #June 6, 2015
+- Michael 
+- Pat
+- Andrew
+- Audrey
+- Reid
+- Shawna
+- Mary Anne
+
+Worked on: 
+Shawna and Reid archived and reformatted wiki documentation. Pat and Michael audited wiki documentation articles. Andrew audited the Calagator.org about language. Mary Anne audited the gem installation process.
 
 #May 16, 2015
 Participants:
