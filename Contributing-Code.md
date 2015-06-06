@@ -1,0 +1,1 @@
+[Calagator Installation](https://github.com/calagator/calagator/blob/master/INSTALL.md)
