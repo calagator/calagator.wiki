@@ -2,12 +2,13 @@
 
 * [[Removing Duplicate Events and Venues]]
 * [[Removing Spam]]
-* [[Supported Import Formats]]
+* [[Importing Events]]
 * [[Mobile Apps]]
 
 ### Running a site
 
 * [[Preventing Spam]]
+* [[Supported Import Formats]]
 * [[List of Calagator Instances|CalagatorInTheWild]]
 
 ### Contributing
