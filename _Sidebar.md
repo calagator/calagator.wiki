@@ -1,17 +1,17 @@
-### Using Calagator
+### Using a Calagator Instance
 
 * [[Removing Duplicate Events and Venues]]
 * [[Removing Spam]]
 * [[Importing Events]]
 * [[Mobile Apps]]
 
-### Running a site
+### Running a Calagator Instance
 
 * [[Creating a Calagator Instance]]
 * [[Deploying a Calagator Instance]]
 * [[Preventing Spam]]
 * [[Supported Import Formats]]
-* [[List of Calagator Instances|CalagatorInTheWild]]
+* [[List of Calagator Instances]]
 
 ### Contributing to Calagator
 * [[Code of Conduct]]
