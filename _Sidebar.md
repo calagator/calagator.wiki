@@ -7,6 +7,8 @@
 
 ### Running a site
 
+* [[Creating a Calagator Instance]]
+* [[Deploying a Calagator Instance]]
 * [[Preventing Spam]]
 * [[Supported Import Formats]]
 * [[List of Calagator Instances|CalagatorInTheWild]]
