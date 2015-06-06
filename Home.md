@@ -9,3 +9,5 @@
 ### Get oriented
 
 See what we've been up to recently by checking out our recent [code sprint notes](Code-Sprint-Notes-and-Status-Reports). Find a place to start in our [open issues](https://github.com/calagator/calagator/issues), on our [mailing list](https://groups.google.com/forum/#!forum/calagator-development), or on IRC (freenode#calagator).
+
+_[Historical documentation archives](https://github.com/calagator/wiki-archive/wiki)_
