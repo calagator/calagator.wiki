@@ -1,12 +1,12 @@
-Calagator instances outside the calagator.org domain
+This is a list of all known Calagator instances in the wild.
 
-Links to sites using Calagator:
+## Sites using Calagator
 
 -   [Tol-Calagator (Toledo)](http://tol-calagator.org/)
 -   [Memphis] (http://calendar.volunteerodyssey.org/)
 -   [Grand Rapids, MI DIY Community](http://cal.g-rad.org/)
 
-Historical sites that used Calagator:
+## Historical sites that used Calagator
 
 -  ~~[FOSS-kalendaren (Sweden)](http://fosskalendern.se/)~~
 -  ~~[KC Cal](http://kctechcal.com/)~~
