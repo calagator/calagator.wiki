@@ -4,7 +4,7 @@ Want to release a new version of the [calagator gem](https://rubygems.org/gems/c
 
 First, ensure that the code you're planning to release actually works. Any code that we release should be passing [Travis builds](http://travis-ci.org/calagator/calagator) and not include any untested changes.
 
-You should be able to run `gem build calagator.gemspec` without issue.
+You should be able to run `gem build calagator.gemspec` without issue. Some warnings, in the form of `WARNING:  pessimistic dependency on geokit (~> 1.9.0) may be overly strict` are expected.
 
 ### Determine the Next Version
 
