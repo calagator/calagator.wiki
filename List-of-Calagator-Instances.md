@@ -5,6 +5,7 @@ This is a list of all known Calagator instances in the wild.
 -   [Tol-Calagator (Toledo)](http://tol-calagator.org/)
 -   [Memphis] (http://calendar.volunteerodyssey.org/)
 -   [Grand Rapids, MI DIY Community](http://cal.g-rad.org/)
+-   [CruzCal, Santa Cruz's Arts and Culture Calendar](http://cruzcal.org)
 
 ## Calagator forks
 
