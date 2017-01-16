@@ -6,7 +6,7 @@ This is a list of all known Calagator instances in the wild.
 -   [Memphis] (http://calendar.volunteerodyssey.org/)
 -   [Grand Rapids, MI DIY Community](http://cal.g-rad.org/)
 -   [CruzCal, Santa Cruz's Arts and Culture Calendar](http://cruzcal.org)
--   [Nashvl - Nashville's Tech Calendar](http://cal.nashvl.org]
+-   [Nashvl - Nashville's Tech Calendar](http://cal.nashvl.org)
 
 ## Calagator forks
 
