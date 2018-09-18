@@ -3,8 +3,6 @@ This is a list of all known Calagator instances in the wild.
 ## Sites using Calagator
 
 -   [Toledo Tech Events](http://toledotechevents.org/)
--   [Memphis] (http://calendar.volunteerodyssey.org/)
--   [Grand Rapids, MI DIY Community](http://cal.g-rad.org/)
 -   [CruzCal, Santa Cruz's Arts and Culture Calendar](http://cruzcal.org)
 -   [Nashvl - Nashville's Tech Calendar](http://cal.nashvl.org)
 
@@ -22,4 +20,6 @@ This is a list of all known Calagator instances in the wild.
 -   ~~[Corvalligator](http://corvalligator.org)~~
 -   ~~[BendCal](http://bendcal.org)~~
 -   ~~[TechCLT](http://calendar.techclt.com/)~~
+-   ~~[Grand Rapids, MI DIY Community](http://cal.g-rad.org/)~~
+-   ~~[Memphis](http://calendar.volunteerodyssey.org/)~~
 
