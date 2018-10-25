@@ -1,7 +1,3 @@
-Code Sprint Status Reports
-
-**Labels:**Phase-Requirements,Phase-Implementation,Featured
-
 This page describes the code sprints that helped build Calagator. Earlier on, we would have many people meet together at a venue for big, formal code sprints, followed by sessions to massage the resulting code into something we could deploy. Later on, development shifted towards individuals or smaller teams of volunteers working separately at informal hacking sessions.
 
 -   [June 6, 2015](#june-6-2015)
@@ -52,7 +48,7 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 -   [February 2, 2008](#february-2-2008)
 -   [January 19, 2008](#january-19-2008)
 
-#June 6, 2015
+# June 6, 2015
 - Michael 
 - Pat
 - Andrew
@@ -64,7 +60,7 @@ This page describes the code sprints that helped build Calagator. Earlier on, we
 Worked on: 
 Shawna and Reid archived and reformatted wiki documentation. Pat and Michael audited wiki documentation articles. Andrew audited the Calagator.org about language. Mary Anne audited the gem installation process.
 
-#May 16, 2015
+# May 16, 2015
 Participants:
 - Audrey
 - Reid
@@ -76,7 +72,7 @@ Pat reviewed UX bugs and worked on filing more mobile design ones.
 Shawna worked on adding useful tags to bugs, in the style of ones used on Growstuff.
 Shawna and Audrey worked on #364
 
-#April 4, 2015
+# April 4, 2015
 Participants:
 - Anne
 - Natalie
@@ -86,8 +82,6 @@ Participants:
 - Reid
 - Eric
 - Sam
-
-
 
 ### Work:
 
@@ -101,7 +95,7 @@ Participants:
 
 
 
-#March 21, 2015
+# March 21, 2015
 Participants:
 - [Shawna][shawna]
 - [Reid][reid]
@@ -136,7 +130,7 @@ Participants:
 * Release Calagator as a non-pre gem
 * Any of our open issues!
 
-#March 14, 2015
+# March 14, 2015
 Participants:
 - [Amy][amy]
 - [Eric][eric]
@@ -171,11 +165,11 @@ Things that would be useful:
 [ariel]: https://github.com/arielspear
 [eric]: https://github.com/edrex
 
-#February 21, 2015
+# February 21, 2015
 
 No notes were taken for this code sprint.
 
-#February 7, 2015
+# February 7, 2015
 Participants:
 Audrey, Micah, James K., Maureen, Shawna, Adam, Ryan McC, Aaron, Jason, Alex, Mary Anne, Dustin, Rob
 
@@ -206,7 +200,7 @@ git fetch
 Mary Anne
 
 
-#January 3, 2015
+# January 3, 2015
 ## Participants
 
 - [Chance][chance]
@@ -227,16 +221,16 @@ Reid reviewed [#272](https://github.com/calagator/calagator/pull/272), a refacto
 
 Mason introduced [#275](https://github.com/calagator/calagator/pull/275), which replaces the JavaScript time pickers with a newer alternative that provides a better user experience.
 
-##New Issues
+## New Issues
 
-##Next Time
+## Next Time
 
 [matt]: https://github.com/winescout
 [chance]: https://github.com/pdxchance
 [jennifer]: https://github.com/jenmccarthy
 [mason]: https://github.com/medemas]
 
-#December 6, 2014
+# December 6, 2014
 ## Participants
 - [Shawna Scott][shawna]
 - [JJ][jj]
@@ -262,7 +256,7 @@ Issue [#257](https://github.com/calagator/calagator/issues/257), fix latitude va
 
 Pull requests [#254](https://github.com/calagator/calagator/issues/254) (tag icon improvements) and [#255](https://github.com/calagator/calagator/issues/255) (iCal rendering cleanup) were filed. Reid and Micah, respectively. 
 
-##New Issues
+## New Issues
 
 Issue [#249](https://github.com/calagator/calagator/issues/249)  addresses a feature request giving users the ability to easily see previous/past events. Split out from [#245](https://github.com/calagator/calagator/issues/245) by Sumana.
 
@@ -296,7 +290,7 @@ The next code sprint will be [Saturday January 3, 2015](http://calagator.org/eve
 
 *Notes compiled from Issue [#238](https://github.com/calagator/calagator/issues/238)* by [Jim][jim]
 
-#November 8, 2014
+# November 8, 2014
 ## Participants
 
 - Shawna Scott (@shawnacscott)
@@ -333,7 +327,7 @@ Tina fixed the white bubble bug, where resizing the screen narrow caused the act
 
 We decided the next code sprint will be Saturday, December 6, 2014.
 
-#October 18, 2014
+# October 18, 2014
 ## Participants:
 * Shawna
 * Tina
@@ -342,10 +336,10 @@ We decided the next code sprint will be Saturday, December 6, 2014.
 * Maureen
 
 ## What we worked on:
-*Mary Anne and Kelly worked on setting up development environment. More info is need for setting up SQLlite the first time. 
+* Mary Anne and Kelly worked on setting up development environment. More info is need for setting up SQLlite the first time. 
 
 
-#August 23, 2014
+# August 23, 2014
 ## Participants:
 * Reid
 * Audrey
@@ -362,7 +356,7 @@ We decided the next code sprint will be Saturday, December 6, 2014.
 * Audrey added a code of conduct for the project to our wiki #142 
 * We also helped three new participants set up the project for development.
 
-#August 10, 2014
+# August 10, 2014
 ## Participants
 * Reid
 * Shawna Scott
