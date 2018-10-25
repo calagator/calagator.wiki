@@ -8,4 +8,4 @@ The Portland tech community needs a calendar that is...
 * exported into every calendar format we can for easy publishing and reuse.
 * owned by the community: not dependent on the continued participation/support of any individual contributor or company
 
-Over the course of [many in-person code sprints|Code Sprint Notes and Status Reports]], we built a Ruby on Rails application and deployed it at [[calagator.org]], where it remains in active use.
+Over the course of [[many in-person code sprints|Code Sprint Notes and Status Reports]], we built a Ruby on Rails application and deployed it at [calagator.org](https://calagator.org), where it remains in active use.
