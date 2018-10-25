@@ -1,3 +1,8 @@
+### About Calagator
+
+* [[History]]
+* [[FAQ]]
+
 ### Using a Calagator Instance
 
 * [[Importing Events]]
