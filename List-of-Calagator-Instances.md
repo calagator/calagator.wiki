@@ -22,6 +22,6 @@ This is a list of all known Calagator instances in the wild.
 -   ~~[Grand Rapids, MI DIY Community](http://cal.g-rad.org/)~~
 -   ~~[Memphis](http://calendar.volunteerodyssey.org/)~~
 
-## Sites that uses to use Calagator
+## Sites that used to use Calagator
 
 -   [CruzCal, Santa Cruz's Arts and Culture Calendar](http://cruzcal.org)
